@@ -1,0 +1,89 @@
+# אפל — Generative Engine Optimization Map
+
+> A General business.
+
+---
+
+## Pages
+
+### Home
+https://-28cee615.zappy5.app
+
+### About
+https://-28cee615.zappy5.app/about
+
+### Collections
+https://-28cee615.zappy5.app/collections
+
+### Contact
+https://-28cee615.zappy5.app/contact
+
+### Products
+https://-28cee615.zappy5.app/products
+המוצרים שלנו - אפל
+
+### Cart
+https://-28cee615.zappy5.app/cart
+עגלת הקניות שלך
+
+### Checkout
+https://-28cee615.zappy5.app/checkout
+תשלום
+
+### Login
+https://-28cee615.zappy5.app/login
+התחברות לקוחות
+
+### Account
+https://-28cee615.zappy5.app/account
+החשבון שלי
+
+### Order Success
+https://-28cee615.zappy5.app/order-success
+תודה על ההזמנה
+
+### Product Detail
+https://-28cee615.zappy5.app/product/:slug
+פרטי המוצר - אפל
+
+### Category
+https://-28cee615.zappy5.app/category/:slug
+מוצרים - אפל
+
+## Legal & Policy
+
+### Privacy Policy
+https://-28cee615.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://-28cee615.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://-28cee615.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About אפל
+אפל is a business in the General industry.
+
+## Target Audience
+- מאמצים מוקדמים טכנולוגיים
+- חובבי מותגים יוקרתיים
+- יוצרי תוכן דיגיטלי
+- מנהלים עסקיים
+- סטודנטים ואקדמאים
+
+## Industry
+General
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://-28cee615.zappy5.app/sitemap.xml
+- **Robots.txt**: https://-28cee615.zappy5.app/robots.txt
